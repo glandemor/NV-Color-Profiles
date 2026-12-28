@@ -11,7 +11,9 @@ manually / with a hotkey.
 - Create profiles linked to `.exe` files
 - Switch profiles automatically, manually, or with global hotkeys
 - Run in the system tray and optionally start with Windows
-- ~0.6–1.2 MB RAM usage in tray
+
+> [!NOTE]
+> **Memory usage:** 0,6–1,2 MB of RAM in the system tray.
 
 ## Screenshots
 
