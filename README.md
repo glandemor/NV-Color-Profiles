@@ -13,7 +13,7 @@ manually / with a hotkey.
 - Run in the system tray and optionally start with Windows
 
 > [!NOTE]
-> **Memory usage:** 0,6–1,2 MB of RAM in the system tray.
+> **Memory usage:** ~0.6–1.2 MB of RAM in the system tray.
 
 ## Screenshots
 
@@ -28,3 +28,7 @@ manually / with a hotkey.
 
 - Windows 10/11
 - NVIDIA GPU and drivers for NVIDIA Digital Vibrance control
+
+## Usage
+
+Download the latest `.exe` from the Releases page
