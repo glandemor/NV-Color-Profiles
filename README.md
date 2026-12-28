@@ -11,14 +11,16 @@ manually / with a hotkey.
 - Create profiles linked to `.exe` files
 - Switch profiles automatically, manually, or with global hotkeys
 - Run in the system tray and optionally start with Windows
+- ~0.6–1.2 MB RAM usage in tray
 
 ## Screenshots
 
 ### Interface
-![NV Color Profiles interface](screenshots/interface.jpg)
+![NV Color Profiles interface](https://github.com/user-attachments/assets/f002fa97-9cf2-4424-8df1-05e42eedf02a)
 
 ### Resource usage
-![Resource usage](screenshots/usage.jpg)
+![Resource usage](https://github.com/user-attachments/assets/896bb621-d12c-4da8-b276-10591293c152)
+
 
 ## Requirements
 
